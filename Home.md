@@ -9,7 +9,7 @@ Welcome to the h5py wiki!
 2. conda activate base
 3. Add hdf5.dll location into your PATH. set PATH=%PATH%;D:\h5\bin
 4. Add hdf5.h location into your INCLUDE. set INCLUDE=%INCLUDE%;D:\h5\include
-5. Add hdf5.lib location to your LIB. set LIB=%LIBPATH%;D:\h5\lib
+5. Add hdf5.lib location to your LIB. set LIB=%LIB%;D:\h5\lib
 
 ## Example of hdf5.dll error
 ```
