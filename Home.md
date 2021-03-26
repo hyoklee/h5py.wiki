@@ -1,0 +1,21 @@
+Welcome to the h5py wiki!
+
+# Set up conda
+1. Install miniconda3 on mconda3.
+2. Add both **mconda3\** and **mconda3\condabin** into your PATH.
+
+# Building on Windows
+1. conda info --envs
+2. conda activate base
+
+```
+(base) D:\h5py>python setup.py build
+running build
+running build_py
+running build_ext
+Loading library to get build settings and version: hdf5.dll
+error: Unable to load dependency HDF5, make sure HDF5 is installed properly
+error: [WinError 126] The specified module could not be found
+
+(base) D:\h5py>SET PATH=%PATH%;d:\h5\bin
+```
