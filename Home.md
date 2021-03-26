@@ -2,12 +2,14 @@ Welcome to the h5py wiki!
 
 # Set up conda
 1. Install miniconda3 on mconda3.
-2. Add both **mconda3\** and **mconda3\condabin** into your PATH.
+2. Add both **mconda3** and **mconda3\condabin** into your PATH.
 
 # Building on Windows
 1. conda info --envs
 2. conda activate base
+3. Add hdf5.dll location into your PATH. 
 
+## Example of hdf5.dll error
 ```
 (base) D:\h5py>python setup.py build
 running build
