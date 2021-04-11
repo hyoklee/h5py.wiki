@@ -5,8 +5,8 @@ Welcome to the h5py wiki!
 2. Add both **mconda3** and **mconda3\condabin** into your PATH.
 
 # Building on Windows
-1. conda info --envs
-2. conda activate base
+1. D:\mconda3\condabin\conda info --envs
+2. D:\mconda3\condabin\conda activate base
 3. Add hdf5.dll location into your PATH. set PATH=%PATH%;D:\h5\bin
 4. Add hdf5.h location into your INCLUDE. set INCLUDE=%INCLUDE%;D:\h5\include
 5. Add hdf5.lib location to your LIB. set LIB=%LIB%;D:\h5\lib
