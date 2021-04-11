@@ -23,3 +23,12 @@ error: [WinError 126] The specified module could not be found
 
 (base) D:\h5py>SET PATH=%PATH%;d:\h5\bin
 ```
+
+# Test
+```
+(base) D:\mconda3>python
+Python 3.7.7 (default, May  6 2020, 11:45:54) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>import h5py
+>>>h5py.run_tests()
+```
