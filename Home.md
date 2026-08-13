@@ -1,4 +1,7 @@
-Welcome to the h5py wiki!
+# Performance
+
+* [Time](https://hyoklee.github.io/h5py/benchmarks/time/)
+* [Speed](https://hyoklee.github.io/h5py/benchmarks/speed/)
 
 # Set up conda
 1. Install miniconda3 on mconda3.
